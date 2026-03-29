@@ -60,6 +60,5 @@ To test the agent on your own machine, follow these steps:
 ---
 
 **Created by:** Dewansh Kejriwal (25BAI10417)  
-**Course:** B.Tech in Artificial Intelligence & Machine Learning
+**Course:** B.Tech in Computer Science  (Artificial Intelligence & Machine Learning)
 
-**Would you like me to double-check your `src/solver.py` code to make sure the BFS and A* logic matches this README perfectly?**chine Learning
