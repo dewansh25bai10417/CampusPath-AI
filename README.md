@@ -1,5 +1,5 @@
 
-# 📍 CampusPath AI: The Hostel-to-Lab Navigator
+# CampusPath AI: The Hostel-to-Lab Navigator
 
 Imagine it's 8:55 AM. You are at the **Hostel (S)** and need to reach the **AI Lab (G)** for a 9:00 AM class. The campus isn't an empty field—there are buildings, walls, and restricted zones **(#)** blocking your path. 
 
@@ -7,7 +7,7 @@ I built this Python-based **Problem-Solving Agent** to determine the most effici
 
 ---
 
-## 🧠 How the Agent "Thinks"
+## How the Agent "Thinks"
 
 | Algorithm | The Strategy | My Observation |
 | :--- | :--- | :--- |
@@ -16,7 +16,7 @@ I built this Python-based **Problem-Solving Agent** to determine the most effici
 
 ---
 
-## 📊 Real-World Results
+##  Real-World Results
 
 When I ran the agent on my simulated campus map, here is how it performed:
 
@@ -28,7 +28,7 @@ When I ran the agent on my simulated campus map, here is how it performed:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 * `src/solver.py`: The core logic for the BFS and A* search algorithms.
 * `.gitignore`: Keeps the repository clean by hiding temporary `__pycache__` files.
@@ -36,13 +36,13 @@ When I ran the agent on my simulated campus map, here is how it performed:
 
 ---
 
-## 🚀 How to Run the Solver
+## How to Run the Solver
 
 To test the agent on your own machine, follow these steps:
 
 1. **Clone the Repo:**
    ```bash
-   git clone https://github.com/dewansh25bai10417/Automated-Job-Search-Portal-Monitor
+   git clone [https://github.com/dewansh25bai10417/CampusPath-AI]
    ```
 
 2. **Run the Script:**
