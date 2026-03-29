@@ -4,10 +4,13 @@
 Imagine it's 8:55 AM. You are at the Hostel (S) and need to reach the AI Lab (G) for a 9:00 AM class. The campus isn't an empty field—there are buildings, walls, and restricted zones (#) blocking your path.
 
 I built this Python-based Problem-Solving Agent to determine the most efficient route across a 7x7 campus grid using two distinct "AI Brains": BFS (Uninformed) and A* (Informed).
+
 🧠 How the Agent "Thinks"
+
 Algorithm	The Strategy	My Observation
 BFS	"The Blind Wanderer"	It explores every direction equally. While it's guaranteed to find the shortest path, it wastes energy checking areas far away from the goal.
 A Search*	"The Smart Navigator"	It uses a Heuristic (Manhattan Distance) to "sense" where the Goal is. It is much more efficient because it prioritizes moves that get it closer to the Lab.
+
 📊 Real-World Results
 
 When I ran the agent on my simulated campus map, here is how it performed:
